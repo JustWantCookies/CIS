@@ -4,6 +4,16 @@ Proof of concept for an application built on **at least 3 cloud services** (sing
 documentation. Topic not chosen yet: see `task.md`. The full assignment text is in `assignment/requirements.md`
 (gitignored: it stays local, never commit or quote it in the public repo).
 
+## Focus: security
+The project is graded in a **security lecture**, so security is the main focus, not a side section. Treat it as a
+design driver everywhere:
+- Every architecture and service decision states its security reasoning (in `history/decisions.md` and docs 01/03).
+- Secure by default: least-privilege access/IAM, secrets out of code, TLS everywhere, input validation server-side,
+  authentication and authorization, rate limiting, logging/monitoring.
+- `docs/06-security.md` is the core document: threat model (assets, attackers, threats, e.g. STRIDE), mitigations
+  per threat mapped to the concrete service configuration, residual risks, and references (e.g. OWASP Top 10).
+- Show security measures working in the PoC, not only on paper.
+
 ## Minimal functional requirements
 - Data entry with validation
 - Data transformation
