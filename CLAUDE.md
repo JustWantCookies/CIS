@@ -34,6 +34,9 @@ documentation. Topic not chosen yet: see `task.md`. The full assignment text is 
 7. Literature & AI prompt index: log every AI prompt that shaped code or docs here
 
 ## Rules
-- Public repo: no secrets, keys, `.env`, tfstate or account IDs in git; use `.env.example` / `*.tfvars.example`.
+- **This repo is PUBLIC** (github.com/JustWantCookies/CIS). Nothing that is in any way critical goes into it: no
+  secrets, keys, tokens, passwords, `.env`, tfstate, account/subscription/project IDs, internal URLs or endpoints,
+  personal data (names, emails, addresses), real user data, or the course assignment text. Use `.env.example` /
+  `*.tfvars.example` with placeholders. When in doubt, leave it out and ask.
 - Keep the PoC small and free-tier where possible; note the real cost figures in `docs/04-costs.md`.
 - Record decisions in `history/decisions.md` when made, and a line in `history/log.md` per work session.
