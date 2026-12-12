@@ -2,6 +2,7 @@
 // hygiene, account deletion. (OWASP A03 Injection, A05 Misconfiguration)
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { randomBytes } from "node:crypto";
 import { admin, anon, API_URL, ANON_KEY, day, freeCars, newUser, rest, sql, verifiedUser } from "./helpers.mjs";
 
 test("SEC-40 search validates input; injection strings are rejected, not executed", async () => {
@@ -71,8 +72,9 @@ test("SEC-46 sign-up and sign-in require a bot-protection (Turnstile) token", as
   // Mitigation for the residual sign-up enumeration risk (doc 06): every probe
   // costs a solved challenge, plus Supabase's per-IP auth rate limits.
   const email = `nocaptcha-${Date.now()}@example.test`;
-  const up = await anon().auth.signUp({ email, password: "Abcdefghijk1" });
+  const password = `T3st-${randomBytes(9).toString("base64url")}aA1`; // throwaway, generated per run
+  const up = await anon().auth.signUp({ email, password });
   assert.ok(up.error, "sign-up without captcha rejected");
-  const inn = await anon().auth.signInWithPassword({ email, password: "Abcdefghijk1" });
+  const inn = await anon().auth.signInWithPassword({ email, password });
   assert.match(inn.error?.message ?? "", /captcha/i);
 });
