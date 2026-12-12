@@ -54,7 +54,7 @@ Status legend: `[ ]` open, `[~]` in progress, `[x]` done.
       audit log table, no custom domain, minimal functional tests but full security tests
 - [x] Data model: `profiles`, `providers`, `cars` (price per car, so no separate offers table), `bookings`,
       `mock_inbox`, `audit_log`; internal `private.verification_codes`, `private.rate_limits`
-- [ ] Architecture diagram + booking sequence → `docs/01`
+- [x] Architecture diagram + booking sequence → `docs/01`
 
 ## 2. PoC
 - [x] Repo scaffold: `src/web/` (frontend), `infra/supabase/` (config, migrations, seed, functions), `.env.example`
@@ -101,13 +101,13 @@ Automated in `tests/security/` (SEC-01 … SEC-46, 34 tests, all passing locally
 - [x] Supabase Security Advisor: only the intended info finding (private tables have RLS on and no policies)
 
 ## 4. Documentation (`docs/`)
-- [ ] 01 Software architecture
-- [ ] 02 Deployment options
-- [ ] 03 Cloud services used: description + reason for selection
-- [ ] 04 Cost structure at different usage levels
-- [ ] 05 Configuration of used cloud services
-- [ ] 06 Security considerations (core document)
-- [ ] 07 Literature & AI prompt index
+- [x] 01 Software architecture
+- [x] 02 Deployment options (hosted deployment itself still open, see section 2)
+- [x] 03 Cloud services used: description + reason for selection
+- [x] 04 Cost structure at different usage levels (prices as of 2026-12-12)
+- [x] 05 Configuration of used cloud services
+- [x] 06 Security considerations (core document)
+- [x] 07 Literature & AI prompt index (add prompts of later sessions)
 
 ## 5. Wrap-up
 - [ ] Check every requirement in `assignment/requirements.md` against the map above

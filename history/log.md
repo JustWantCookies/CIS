@@ -3,6 +3,10 @@
 Dated entries, newest first: what was done, by whom, open points.
 
 ## 2026-12-12
+- Docs 01–07 written from code, tests and decisions: architecture (Mermaid diagrams), deployment options + CLI
+  procedure, services with security reasoning, costs at 4 usage levels (prices read 2026-12-12), configuration incl.
+  hosted checklist, security (STRIDE, OWASP mapping, SEC test table, review findings, residual risks), literature +
+  AI prompt index. Open: hosted deployment, then fill in demo URL check and header scan (doc 06 § 6.8).
 - Use case set: car rental comparison (mock, fictional brand); platform Supabase.
 - CLAUDE.md: security bar raised ("very secure"), use case and rules added.
 - task.md: requirement-to-deliverable map, functional rules, task plan.
