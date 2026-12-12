@@ -15,7 +15,8 @@ A new environment can therefore be rebuilt from the repository and reviewed in a
 
 **Status (2026-12-12):** the full stack runs locally and in CI (Supabase CLI + Docker). The hosted Supabase and
 Cloudflare projects still have to be created with the course accounts (`task.md`, section 2). The steps below are the
-procedure for that.
+procedure for that; the click-by-click version with placeholders, dashboard settings, smoke test and
+troubleshooting is [`SETUP.md`](../SETUP.md).
 
 ## 2.2 Environments
 

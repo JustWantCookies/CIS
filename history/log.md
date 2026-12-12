@@ -3,6 +3,8 @@
 Dated entries, newest first: what was done, by whom, open points.
 
 ## 2026-12-12
+- `SETUP.md` added: step-by-step hosted setup (Cloudflare Pages + Turnstile, Supabase project, CLI deploy,
+  dashboard-only settings, first admin, smoke test, troubleshooting); root `.env.example` with placeholders.
 - Docs 01–07 written from code, tests and decisions: architecture (Mermaid diagrams), deployment options + CLI
   procedure, services with security reasoning, costs at 4 usage levels (prices read 2026-12-12), configuration incl.
   hosted checklist, security (STRIDE, OWASP mapping, SEC test table, review findings, residual risks), literature +

@@ -14,6 +14,8 @@ Cloudflare (Pages, Turnstile), with security as the main focus.
 6. [Security considerations](docs/06-security.md)
 7. [Literature & AI prompt index](docs/07-literature-and-ai-prompts.md)
 
+**Deploy to Supabase + Cloudflare:** step-by-step guide in [`SETUP.md`](SETUP.md).
+
 Tasks and status: [`task.md`](task.md). Decisions: [`history/decisions.md`](history/decisions.md).
 
 ## Run locally
