@@ -1,0 +1,11 @@
+{
+  "name": "definitely-mietwagen-security-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "./run-local.sh"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0"
+  }
+}

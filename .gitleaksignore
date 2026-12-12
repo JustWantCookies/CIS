@@ -1,0 +1,7 @@
+# Reviewed false positives (gitleaks scans the whole history, so a fixed file
+# still matches in the old commit). Each entry: commit:file:rule:line.
+# c09a12d: SEC-46 used a hard-coded dummy password for a throwaway local test
+# account that is never created (sign-up without captcha is rejected). Since
+# replaced by a password generated at runtime.
+c09a12d28f234238be16a02ded488d1d186766b6:tests/security/05-api-hardening.test.mjs:generic-api-key:74
+c09a12d28f234238be16a02ded488d1d186766b6:tests/security/05-api-hardening.test.mjs:generic-api-key:76
